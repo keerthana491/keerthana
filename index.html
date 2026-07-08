@@ -1,64 +1,232 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Senthil Borewells</title>
+    <title>Employee Registration Form</title>
 </head>
+<body>
 
-<body bgcolor="lightyellow">
-
-<center>
-
-<h1>Senthil Borewells</h1>
-
-<p><b>Professional Borewell Drilling Services</b></p>
-
-<img src="borewell.jpg" alt="Borewell Machine" width="400" height="250">
-
-<h2>About Us</h2>
-
-<p>We provide borewell drilling services for homes, farms and industries.</p>
-<p> 51 years in this business.</p>
-
-<h2>Our Services</h2>
-
-<ul>
-    <li>Borewell Drilling</li>
-    <li>Deep Bore Drilling</li>
-    <li>Agricultural Borewells</li>
-</ul>
-
-<h2>Contact</h2>
-
-<p>
-9443220917<br>
-9043036381<br>
-9842350510<br>
-9894903019
-</p>
-
-<p>
-Kumar street, Near rangasamy kulam<br>
-Kanchipuram - 631501
-</p>
-
-<h2>Enquiry Form</h2>
+<h2 align="center">Employee Registration Form</h2>
 
 <form>
+<table align="center" cellpadding="8">
 
-Name:<br>
-<input type="text" placeholder="Enter your name" required><br><br>
+<tr>
+    <td>First Name</td>
+    <td><input type="text" name="fname"></td>
+</tr>
 
-Phone:<br>
-<input type="tel" placeholder="Enter your phone number" required><br><br>
+<tr>
+    <td>Last Name</td>
+    <td><input type="text" name="lname"></td>
+</tr>
 
-Address:<br>
-<textarea rows="4" cols="30" placeholder="Enter your address"></textarea><br><br>
+<tr>
+    <td>Email</td>
+    <td><input type="email" name="email"></td>
+</tr>
 
-<input type="submit" value="Submit">
+<tr>
+    <td>Password</td>
+    <td><input type="password" name="password"></td>
+</tr>
 
+<tr>
+    <td>Confirm Password</td>
+    <td><input type="password" name="cpassword"></td>
+</tr>
+
+<tr>
+    <td>Phone Number</td>
+    <td><input type="tel" name="phone"></td>
+</tr>
+
+
+<tr>
+    <td>Date of Birth</td>
+    <td><input type="date" name="dob"></td>
+</tr>
+
+<tr>
+    <td>Age</td>
+    <td><input type="number" name="age"></td>
+</tr>
+
+<tr>
+    <td>Gender</td>
+    <td>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+    </td>
+</tr>
+
+<tr>
+    <td>Nationality</td>
+    <td><input type="text" name="nationality"></td>
+</tr>
+
+
+<tr>
+    <td>Blood Group</td>
+    <td>
+        <select>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Department</td>
+    <td>
+        <select>
+            <option>HR</option>
+            <option>Finance</option>
+            <option>IT</option>
+            <option>Marketing</option>
+            <option>Sales</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Job Role</td>
+    <td><input type="text" name="jobrole"></td>
+</tr>
+
+<tr>
+    <td>Employee ID</td>
+    <td><input type="text" name="empid"></td>
+</tr>
+
+<tr>
+    <td>Experience</td>
+    <td><input type="number" name="experience"> Years</td>
+</tr>
+
+<tr>
+    <td>Salary Expectation</td>
+    <td><input type="number" name="salary"></td>
+</tr>
+
+<tr>
+    <td>Skills</td>
+    <td>
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> JavaScript
+        <input type="checkbox"> Python
+        <input type="checkbox"> Java
+    </td>
+</tr>
+
+<tr>
+    <td>Languages Known</td>
+    <td>
+        <input type="checkbox"> English
+        <input type="checkbox"> Tamil
+        <input type="checkbox"> Hindi
+        <input type="checkbox"> French
+    </td>
+</tr>
+
+
+<tr>
+    <td>LinkedIn Profile</td>
+    <td><input type="url"></td>
+</tr>
+
+<tr>
+    <td>Search</td>
+    <td><input type="search"></td>
+</tr>
+
+<tr>
+    <td>Joining Month</td>
+    <td><input type="month"></td>
+</tr>
+
+<tr>
+    <td>Interview Week</td>
+    <td><input type="week"></td>
+</tr>
+
+<tr>
+    <td>Preferred Time</td>
+    <td><input type="time"></td>
+</tr>
+
+<tr>
+    <td>Meeting Date & Time</td>
+    <td><input type="datetime-local"></td>
+</tr>
+
+<tr>
+    <td>Upload Resume</td>
+    <td><input type="file"></td>
+</tr>
+
+<tr>
+    <td>Upload Photo</td>
+    <td><input type="file" accept="image/*"></td>
+</tr>
+
+<tr>
+    <td>Skill Level</td>
+    <td><input type="range" min="1" max="10"></td>
+</tr>
+
+<tr>
+    <td>Address</td>
+    <td><textarea rows="4" cols="30"></textarea></td>
+</tr>
+
+<tr>
+    <td>City</td>
+    <td><input type="text"></td>
+</tr>
+
+<tr>
+    <td>State</td>
+    <td><input type="text"></td>
+</tr>
+
+<tr>
+    <td>Country</td>
+    <td><input type="text"></td>
+</tr>
+
+<tr>
+    <td>PIN Code</td>
+    <td><input type="text"></td>
+</tr>
+
+<tr>
+    <td>Comments</td>
+    <td><textarea rows="3" cols="30"></textarea></td>
+</tr>
+
+<tr>
+    <td>Accept Terms</td>
+    <td><input type="checkbox"> I agree to the Terms & Conditions</td>
+</tr>
+
+<tr>
+    <td></td>
+    <td>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </td>
+</tr>
+
+</table>
 </form>
-
-</center>
 
 </body>
 </html>
